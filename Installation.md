@@ -20,7 +20,6 @@ The only major difference, that is not directly the game's fault, is that Steam 
 You can get the Gnoll code basically in 2 ways:
 * Clone the repository. This assumes you have 'git' installed and can use it
 * * Use your favourite git client and clone https://github.com/Nefaro/gnoll.git
-* * You can also use any other method that results in the same outcome
 * The repository (or rather one branch) can also be downloaded as a .zip file.
 * * The download option is under the "Code" button, in the repository view, as the last option
 
