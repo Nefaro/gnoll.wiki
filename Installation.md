@@ -36,11 +36,11 @@ This step will build the Gnoll SDK. This will generate a modified .dll. This .dl
 
 This will build the sdk needed for adding mod capabilities. If everything goes well (without errors), then the result will be a 'sdk' folder (ie C:\Gnoll\sdk) that contains 'GnomoriaSDK.dll' file. 
 
-## Second step: Building the modloader
+## Third step: Building the modloader
 This step will build the Gnoll modloader. The modloader is the facility that uses the SDK hooks to get into the game and that manages the loaded mods and allows them to run.
 
 * Assume that there is a terminal/command prompt open in the Gnoll directory
-* * If not, see the previous step how to get there
+* * If not, see the Second step how to get there
 * Execute the modkit python script with modloader task
 * * `py gnomodkit.py modloader`
 
@@ -50,8 +50,8 @@ Additionally, it provides a new SDK .dll, that also contains the patched code
 
 **Note:** It should not matter, if you have the Steam version or GoG version of Gnomoria. The building process only needs to know the location of the Gnomoria.exe. 
 
-## Third step: Building the mods
-After completing step one and step two, you can already run Gnoll, albeit without any mods. But, you can run the game just to verify, that the mod loader is installed and Gnoll Mod Loader menu item is visible. For running the modded game, take a look at Fourth Step
+## Fourth step: Building the mods
+After completing step two and step three, you can already run Gnoll, albeit without any mods. But, you can run the game just to verify, that the mod loader is installed and Gnoll Mod Loader menu item is visible. For running the modded game, take a look at Fifth Step
 
 * Assume that there is a terminal/command prompt open in the Gnoll directory
 * * If not, see the Second Step how to get there
@@ -65,7 +65,7 @@ If you want to build only a handful mods then:
 * * where <mod_name> is the directory name of the mod, ie 'Challenges' or 'ImportExportTrackedItemsMod' etc
 * * `py gnomodkit.py mod:Challenges mod:ImportExportTrackedItemsMod mod:VeinMiner`
 
-## Fourth step: Run modded Gnomoria
+## Fifth step: Run modded Gnomoria
 To run the modded Gnomoria:
 
 * Assume that there is a terminal/command prompt open in the Gnoll directory
@@ -75,7 +75,7 @@ To run the modded Gnomoria:
 * Have fun
 
 ## Fifth step: Run modded Gnomoria with Steam because of workshop mods
-While the last step showed how to run the modded Gnomoria, it's not quite enough. Namely, the game needs Steam in order to be able to use the workshop mods. 
+While the previous step showed how to run the modded Gnomoria, it's not quite enough. Namely, the game needs Steam in order to be able to use the workshop mods. 
 To run the modded game as Steam game:
 * * If not, see the Second Step how to get there
 * Execute the modkit python script with steam task
