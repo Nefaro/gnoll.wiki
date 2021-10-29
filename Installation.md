@@ -1,4 +1,4 @@
-# Installing on Windows (work in progress)
+# Installing on Windows
 ## Requirements
 * Gnomoria 1.0 
 * * Steam version: https://store.steampowered.com/app/224500/Gnomoria/
