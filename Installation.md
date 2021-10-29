@@ -52,6 +52,7 @@ Additionally, it provides a new SDK .dll, that also contains the patched code
 ## Fourth step: Building the mods
 After completing step two and step three, you can already run Gnoll, albeit without any mods. But, you can run the game just to verify, that the mod loader is installed and Gnoll Mod Loader menu item is visible. For running the modded game, take a look at Fifth Step
 
+For building mods:
 * Assume that there is a terminal/command prompt open in the Gnoll directory
 * * If not, see the Second Step how to get there
 * Execute the modkit python script with mod:all task
