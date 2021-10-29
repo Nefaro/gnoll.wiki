@@ -1,1 +1,3 @@
-Welcome to the gnoll wiki!
+Welcome to the Gnoll wiki!
+Some helpful links
+* [Installation](wiki/Installation)
