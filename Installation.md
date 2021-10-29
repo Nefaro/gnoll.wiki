@@ -77,6 +77,7 @@ To run the modded Gnomoria:
 ## Fifth step: Run modded Gnomoria with Steam because of workshop mods
 While the previous step showed how to run the modded Gnomoria, it's not quite enough. Namely, the game needs Steam in order to be able to use the workshop mods. 
 To run the modded game as Steam game:
+* Assume that there is a terminal/command prompt open in the Gnoll directory
 * * If not, see the Second Step how to get there
 * Execute the modkit python script with steam task
 * * `py gnomodkit.py steam`
