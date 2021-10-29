@@ -13,6 +13,7 @@
 
 ## Note: About Steam version vs GoG version
 There are no differences between the version, except the location. As such, Gnoll does not really care which version you are running, as long as it can find the .exe.
+The only mayor difference is that Steam has Workshop and Gnomoria mods. (I do not know how GoG game works in this regards)
 
 ## First step: Getting the code
 
