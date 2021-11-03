@@ -66,7 +66,7 @@ If you want to build only a handful mods then:
 * * where <mod_name> is the directory name of the mod, ie 'Challenges' or 'ImportExportTrackedItemsMod' etc
 * * `py gnomodkit.py mod:Challenges mod:ImportExportTrackedItemsMod mod:VeinMiner`
 
-## Fifth step: Run modded Gnomoria
+## Fifth step (Option A): Run modded Gnomoria
 To run the modded Gnomoria:
 
 * Assume that there is a terminal/command prompt open in the Gnoll directory
@@ -75,7 +75,7 @@ To run the modded Gnomoria:
 * * `py gnomodkit.py run`
 * Have fun
 
-## Fifth step: Run modded Gnomoria with Steam because of workshop mods
+## Fifth step (Option B): Run modded Gnomoria with Steam because of workshop mods
 While the previous step showed how to run the modded Gnomoria, it's not quite enough. Namely, the game needs Steam in order to be able to use the workshop mods. 
 To run the modded game as Steam game:
 * Assume that there is a terminal/command prompt open in the Gnoll directory
