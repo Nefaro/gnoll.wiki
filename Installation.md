@@ -10,7 +10,7 @@
 * * If not find it here: https://dotnet.microsoft.com/download/visual-studio-sdks
 * Microsoft IL Disassembler
 * * The page (https://docs.microsoft.com/en-us/dotnet/framework/tools/ilasm-exe-il-assembler) says, it comes with Visual Studio so you probably need to install that, for example: https://visualstudio.microsoft.com/vs/community/
-* AND internet connection. The build script will download 3 tools to get stuff done. Everything will be in 'Gnoll/cache' folder and can be removed after build.
+* AND internet connection. The build script will download 3 additional tools to get stuff done. Everything will be in 'Gnoll/cache' folder and can be removed after build.
 
 ## Note: About Steam version vs GoG version
 There are no differences between the version, except the location. As such, Gnoll does not really care which version you are running, as long as it can find the .exe.
