@@ -59,7 +59,7 @@ For building mods:
 * Execute the modkit python script with mod:all task
 * * `py gnomodkit.py mod:all`
 
-This will build all existing mods and will copy them into the right location
+This will build all existing mods and will copy them into the right location.
 If you want to build only a handful mods then:
 * To build a single mod, call
 * * `py gnomodkit.py mod:<mod_name>`
