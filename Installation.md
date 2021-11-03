@@ -25,7 +25,7 @@ You can get the Gnoll code basically in 2 ways:
 * * The download option is under the "Code" button, in the repository view, as the last option
 
 ## Second step: Building the SDK
-This step will build the Gnoll SDK. This will generate a modified .dll. This .dll has reversed the obfuscation and has made private method public for easier code-wise access. The modloader will use this sdk to do its magic.
+This step will build the Gnoll SDK. This will generate a modified .dll. This .dll has the obfuscation reversed and has made private methods public, for easier code-wise access. The modloader will use this sdk to do its magic.
 
 * Open a terminal/command prompt and navigate to the Gnoll source code folder
 * * Windows start -> type "cmd" + enter
