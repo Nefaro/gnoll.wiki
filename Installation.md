@@ -63,7 +63,7 @@ This will build all existing mods and will copy them into the right location.
 If you want to build only a handful mods then:
 * To build a single mod, call
 * * `py gnomodkit.py mod:<mod_name>`
-* * where <mod_name> is the directory name of the mod, ie 'Challenges' or 'ImportExportTrackedItemsMod' etc
+* * where <mod_name> is the directory name of the mod, ie 'Challenges' or 'ImportExportTrackedItemsMod' etc, you can stack several mods into one command
 * * `py gnomodkit.py mod:Challenges mod:ImportExportTrackedItemsMod mod:VeinMiner`
 
 ## Fifth step (Option A): Run modded Gnomoria
