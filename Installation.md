@@ -5,8 +5,9 @@
 * * GoG version: https://www.gog.com/game/gnomoria
 * Python 3.2+
 * * Install it from here: https://www.python.org/downloads/
-* .NET Framework 4.0 or newer
-* * It might already be installed on your Windows, if not find it here: https://dotnet.microsoft.com/download/visual-studio-sdks
+* .NET Framework 4.0 or newer (32bit)
+* * It might already be installed on your Windows at location C:\Windows\Microsoft.NET\Framework\v4.0.30319
+* * If not find it here: https://dotnet.microsoft.com/download/visual-studio-sdks
 * Microsoft IL Disassembler
 * * The page (https://docs.microsoft.com/en-us/dotnet/framework/tools/ilasm-exe-il-assembler) says, it comes with Visual Studio so you probably need to install that, for example: https://visualstudio.microsoft.com/vs/community/
 * AND internet connection. The build script will download 3 tools to get stuff done. Everything will be in 'Gnoll/cache' folder and can be removed after build.
