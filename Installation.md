@@ -46,7 +46,7 @@ This step will build the Gnoll modloader. The modloader is the facility that use
 
 This will use the sdk from previous step, apply a patch from this repository and build a new compiled .exe (GnoMod.exe) and the modloader .dll (GnollModLoader.dll). Both of those files are then copied to the Gnomoria folder, ie C:\Gnomoria\GnoMod.exe, C:\Gnomoria\GnollModLoader.dll.
 With this step you have the basic infrastructure in place. 
-Additionally, it provides a new SDK .dll (GnomoriaSDK-patched.dll), that also contains the patched code
+Additionally, it provides a new SDK .dll (GnomoriaSDK-patched.dll), that contains also the patch.
 
 **Note:** It should not matter, if you have the Steam version or GoG version of Gnomoria. The building process only needs to know the location of the Gnomoria.exe. 
 
