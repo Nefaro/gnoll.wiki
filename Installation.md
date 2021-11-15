@@ -5,7 +5,7 @@
 * * GoG version: https://www.gog.com/game/gnomoria
 * Python 3.2+
 * * Install it from here: https://www.python.org/downloads/
-* .NET Framework 4.0 or newer (32bit)
+* .NET Framework 4.8 or newer (32bit)
 * * It might already be installed on your Windows at location C:\Windows\Microsoft.NET\Framework\v4.0.30319
 * * If not find it here: https://dotnet.microsoft.com/download/visual-studio-sdks
 * Microsoft IL Disassembler
