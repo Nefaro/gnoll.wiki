@@ -1,3 +1,3 @@
 Welcome to the Gnoll wiki!
 Some helpful links
-* [Installation](wiki/Installation)
+* [Manual Installation](wiki/Manual Installation)
