@@ -14,10 +14,10 @@
 * If all goes well, then the Installer will identify your game and will show you the latest patch available: 
 * ![Installer with game exe](https://raw.githubusercontent.com/wiki/Nefaro/gnoll/images/Installer_game_exe.png)
 * If everything goes according to plan, you have now 2 options:
-* You can either mod the original the Gnomoria.exe itself. 
-* * This is useful with Steam, as it allows you to run the modded game via Steam (as usually) and include Steam mods in your games
+* You can either mod the original Gnomoria.exe itself. 
+* * This is useful with Steam, as this allows you to run the modded game via Steam (as usually) and include workshop mods in your games
 * Or you can build a stand-alone exe
-* * This allows you to run the Gnoll modded game separately from the unmodded game
+* * This allows you to run the Gnoll modded game separately from the unmodded, original game .exe. No workshop mods though, game needs to be started via Steam for that.
 * If patching is successful, the Installer shows you the appropriate information: 
 * ![Installer with successful modding](https://raw.githubusercontent.com/wiki/Nefaro/gnoll/images/Installer_successful_modding.png)
 * You will find the stand-alone exe within your Gnomoria directory
