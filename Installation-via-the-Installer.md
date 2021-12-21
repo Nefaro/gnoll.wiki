@@ -1,0 +1,36 @@
+# Installing on Windows
+## Requirements
+* Gnomoria 1.0 
+* * Steam version: https://store.steampowered.com/app/224500/Gnomoria/
+* * GoG version: https://www.gog.com/game/gnomoria
+## First Step: Getting Gnoll
+* Get to the release page and get the latest Installer release, for example: [Gnoll Full Release v1.0](https://github.com/Nefaro/gnoll/releases/tag/full_v1.0)
+* Download the package
+* Extract the package to your selected location
+
+## Second Step: Running the Installer
+* Once you have the package extracted, run the "InstallerGUI.exe". This will open a window akin to this: ![Gnoll Installer](https://raw.githubusercontent.com/wiki/Nefaro/gnoll/images/Installer.png)
+* Click "Browse ..." and select the directory where your "Gnomoria.exe" is located. 
+* If all goes well, then the Installer will identify your game and will show you the latest patch available: 
+* ![Installer with game exe](https://raw.githubusercontent.com/wiki/Nefaro/gnoll/images/Installer_game_exe.png)
+* If everything goes according to plan, you have now 2 options:
+* You can either mod the original the Gnomoria.exe itself. 
+* * This is useful with Steam, as it allows you to run the modded game via Steam (as usually) and include Steam mods in your games
+* Or you can build a stand-alone exe
+* * This allows you to run the Gnoll modded game separately from the unmodded game
+* If patching is successful, the Installer shows you the appropriate information: 
+* ![Installer with successful modding](https://raw.githubusercontent.com/wiki/Nefaro/gnoll/images/Installer_successful_modding.png)
+* You will find the stand-alone exe within your Gnomoria directory
+
+## Third Step: Installing the mods
+* Currently the Installer doesn't handle the mod management (maybe in the future), this means you have to install the mods yourself
+* To install the mods, from the extracted package, copy "Gnoll Mods" directory to your Gnomoria directory
+* The end result should be something like this: 
+* ![Gnoll Mods directory](https://raw.githubusercontent.com/wiki/Nefaro/gnoll/images/gnoll_mods_directory.png)
+
+## Forth Step: Play the game
+* Depending how you modded your game, run the game via Steam or run the stand-alone executable
+* From within the game you should now see "Gnoll Mod Loader" menu option:
+* ![Ingame Gnoll Menu](https://raw.githubusercontent.com/wiki/Nefaro/gnoll/images/ingame_gnoll_menu.png)
+
+
