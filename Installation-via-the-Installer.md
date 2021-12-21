@@ -33,4 +33,5 @@
 * From within the game you should now see "Gnoll Mod Loader" menu option:
 * ![Ingame Gnoll Menu](https://raw.githubusercontent.com/wiki/Nefaro/gnoll/images/ingame_gnoll_menu.png)
 
-
+# Installing on not-Windows
+Ideally I would really love to support other platforms as well, alas I do not have the knowledge and/or the platform. I don't even know, if anyone has Gnomoria running on those other platforms. Anyway, if you have any constructive insight or even want to help with other platforms, I'm sure this will only make things better.
