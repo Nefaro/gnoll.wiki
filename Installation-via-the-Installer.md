@@ -4,7 +4,7 @@
 * * Steam version: https://store.steampowered.com/app/224500/Gnomoria/
 * * GoG version: https://www.gog.com/game/gnomoria
 ## First Step: Getting Gnoll
-* Get to the release page and get the latest Installer release, for example: [Gnoll Full Release v1.0.1](https://github.com/Nefaro/gnoll/releases/tag/full_v1.0.1)
+* Get to the release page and get the latest Installer release, for example: [Gnoll Full Release v1.1](https://github.com/Nefaro/gnoll/releases/tag/full_v1.1)
 * Download the package
 * Extract the package to your selected location
 
