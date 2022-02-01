@@ -23,15 +23,20 @@
 * You will find the stand-alone exe within your Gnomoria directory
 
 ## Third Step: Installing the mods
-* Currently the Installer doesn't handle the mod management (maybe in the future), this means you have to install the mods yourself
-* To install the mods, from the extracted package, copy "Gnoll Mods" directory to your Gnomoria directory
-* The end result should be something like this: 
+* If either of the modding options is used (meaning a standalone .exe exists or the original Gnomoria.exe is modified, the "Copy Mods" button will be enabled.
+* Clicking on the "Copy Mods" button will copy the included mods into the right location.
+* If there is already an existing mods folder, then this will be backed up.
 * ![Gnoll Mods directory](https://raw.githubusercontent.com/wiki/Nefaro/gnoll/images/gnoll_mods_directory.png)
 
 ## Forth Step: Play the game
 * Depending how you modded your game, run the game via Steam or run the stand-alone executable
 * From within the game you should now see "Gnoll Mod Loader" menu option:
 * ![Ingame Gnoll Menu](https://raw.githubusercontent.com/wiki/Nefaro/gnoll/images/ingame_gnoll_menu.png)
+
+# Uninstall / Cleanup Gnoll
+* The Installer also includes "Uninstall" button
+* Using this action will remove the Gnoll Mods folder, will remove the ModLoader and uninstall / unpatch the executable. 
+* After using the uninstall option, nothing of Gnoll should be left. 
 
 # Installing on not-Windows
 Ideally I would really love to support other platforms as well, alas I do not have the knowledge and/or the platform. I don't even know, if anyone has Gnomoria running on those other platforms. Anyway, if you have any constructive insight or even want to help with other platforms, I'm sure this will only make things better.
