@@ -23,7 +23,7 @@
 * You will find the stand-alone exe within your Gnomoria directory
 
 ## Third Step: Installing the mods
-* If either of the modding options is used (meaning a standalone .exe exists or the original Gnomoria.exe is modified, the "Copy Mods" button will be enabled.
+* If either of the modding options is used (meaning a standalone .exe exists or the original Gnomoria.exe is modified), the "Copy Mods" button will be enabled.
 * Clicking on the "Copy Mods" button will copy the included mods into the right location.
 * If there is already an existing mods folder, then this will be backed up.
 * ![Gnoll Mods directory](https://raw.githubusercontent.com/wiki/Nefaro/gnoll/images/gnoll_mods_directory.png)
