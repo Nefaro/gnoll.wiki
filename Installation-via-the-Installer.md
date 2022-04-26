@@ -44,10 +44,10 @@
 
 Surprisingly, installer works out of the box using protontricks to run the installer exe inside the Gnomoria prefix. 
 Tested on Arch Linux using [GE-Proton7-14](https://github.com/GloriousEggroll/proton-ge-custom/releases/tag/GE-Proton7-14)
-* Follow [First Step](#first_step) to get Gnoll
+* Follow [First Step](#first-step-getting-gnoll) to get Gnoll
 * Set up Steam to run Gnomoria via Proton instead of native and run the game at least once so the prefix gets created
 * Use [protontricks](https://github.com/Matoking/protontricks#usage) to run the installer inside Proton/Wine prefix
-* Mod the Gnomoria.exe following [next steps](#second_step) provided for Windows install
+* Mod the Gnomoria.exe following [next steps](#second-step-running-the-installer) provided for Windows install
 
 # Installing on not-Windows
 Ideally I would really love to support other platforms as well, alas I do not have the knowledge and/or the platform. I don't even know, if anyone has Gnomoria running on those other platforms. Anyway, if you have any constructive insight or even want to help with other platforms, I'm sure this will only make things better.
