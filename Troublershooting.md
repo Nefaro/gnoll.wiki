@@ -10,7 +10,7 @@ There are 2 (+1) workarounds:
 * Third (+1) option, you can always build the mods yourself, in your own PC. This won't cause any trouble, but needs some extra steps.
 
 ## Enable debugging
-In case you have some trouble with Gnoll you can try to enable the Debug console and get some extra info about what's going on. This might help you are me to debug and analyze what the issue might be.
+In case you have some trouble with Gnoll you can try to enable the Debug console and get some extra info about what's going on. This might help you or someone else to debug and analyze what the issue might be.
 
 Gnomoria has the debug console built-in, it's behind the "Debug" switch. Gnoll uses the same switch and console to also spit out quite a bit of information about what's going on. 
 
