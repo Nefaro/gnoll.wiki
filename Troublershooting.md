@@ -16,7 +16,7 @@ Gnomoria has the debug console built-in, it's behind the "Debug" switch. Gnoll u
 
 To enable the debug console:
 * Find the Gnomoria.ini settings file
-* On windows it's located at: C:\Users\<username>\Documents\My Games\Gnomoria\settings.ini
+* On windows it's located at: C:\Users\\<username>\Documents\My Games\Gnomoria\settings.ini
 * Under the first section, Gameplay, there will be a "Debug = False" entry, change it to "Debug = True"
 * If the "Debug" switch is missing, then just add it: "Debug = True"
 * Start the game
