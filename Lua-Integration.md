@@ -8,6 +8,7 @@
 ### Enabling/Disabling Lua Integration
 ### Current capabilities
 ## Bootstrapping
+### Enabling Debug for Lua Buttons
 ### Via Gnoll Mods
 ### Via Custom Init script
 ### Script Search Path 
