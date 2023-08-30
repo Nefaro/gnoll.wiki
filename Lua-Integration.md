@@ -28,7 +28,7 @@ In short:
 
 The [official documentation](https://www.moonsharp.org/sandbox.html) has more info about what that means
 ### Enabling/Disabling Lua Integration
-By default Lua Integration is disabled. To enable it I made a [LuaSupport](https://github.com/Nefaro/gnoll/tree/v1.14.0/Gnoll%20Mods/LuaSupport/LuaSupport) mod. Enabling this mod (in-game) also enables the Lua subsystem. Additionally, LuaSupport contains helpful Lua definitions and script that helps me validate if the object mappings are in place and configured, among other things.
+By default Lua Integration is disabled. To enable it I made a [LuaSupport](https://github.com/Nefaro/gnoll/tree/v1.14.0/Gnoll%20Mods/LuaSupport/LuaSupport) mod. Enabling this mod (in-game) also enables the Lua subsystem. Additionally, LuaSupport contains helpful Lua definitions/enums and a script that helps to validate if the object mappings are in place and configured, among other things.
 ### Life-cycle
 The Lua scripts are loaded and the init script is run as early as possible, which means when Gnomoria main menu is loaded. This allows the ModLoader to manage the Mods via in-game UI and maybe in future allows Lua scripts to hook into the UI elements themselves.
 **Note** however this also means, when the init script is executed, not everything is available, namely the game world does not exist.
