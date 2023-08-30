@@ -26,7 +26,7 @@ In short:
         CoreModules.LoadMethods |
         CoreModules.Metatables;`
 
-The official documentation has more info about what that means
+The [official documentation](https://www.moonsharp.org/sandbox.html) has more info about what that means
 ### Enabling/Disabling Lua Integration
 By default Lua Integration is disabled. To enable it I made a [LuaSupport](https://github.com/Nefaro/gnoll/tree/v1.14.0/Gnoll%20Mods/LuaSupport/LuaSupport) mod. Enabling this mod (in-game) also enables the Lua subsystem. Additionally, LuaSupport contains helpful Lua definitions and script that helps me validate if the object mappings are in place and configured, among other things.
 ### Life-cycle
