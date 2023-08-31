@@ -94,14 +94,26 @@ In Lua context there Gnomoria global table defined, named _GNOMORIA. It exposes 
 
 In future there will be more properties, things that might be useful at any given moment.
 ### Supported Events
-- OnNewGameStarted - description etc
-- OnSeasonChange( season )
-- OnNightStart
-- OnDayStart
-- OnDayChange
-- OnGameSave( saver )
-- OnSaveGameLoaded( loader )
-## Planned Future Feature
-### More Mapped Events
-### Access to the Entities
+Currently, there are only a handful events, but future should bring more. 
 
+**Note:** Most of the events (if not all) have an example included in the [ExpLuaIntegration](https://github.com/Nefaro/gnoll/blob/master/Gnoll%20Mods/ExpLuaIntegration/ExpLuaIntegration/Scripts/ModInit.lua) mod.
+
+- OnNewGameStarted - Called once when a new game has started. This is after the definitions have been loaded and the world is generated, but before the UI is drawn.
+- OnSeasonChange( season ) - On the start of the day when the season has change (spring -> summer -> fall -> winter -> spring etc). Argument "season" holds the season enum (also defined in Season.lua, )
+- OnNightStart - Called when the night starts, after sundown.
+- OnDayStart - Called when the new day starts, after sunrise.
+- OnDayChange - Called slightly before OnDayStart
+- OnGameSave( saver ) - Called when saving is in process (either manual or auto). Argument "saver" is defined [here](https://github.com/Nefaro/gnoll/blob/master/GnollModLoader/GnollModLoader/Lua/SaverProxy.cs), has a single method called "save" and expects a C# dictionary or a Lua table (that can be converted to a dictionary object).
+- OnSaveGameLoaded( loader ) - Called when the game has loaded, but before the UI shown and control is given to the palyer. The "loader" object is described [here](https://github.com/Nefaro/gnoll/blob/master/GnollModLoader/GnollModLoader/Lua/LoaderProxy.cs), includes only one method "load()" which returns the same object that was given to the "saver".
+
+## Planned Future Feature
+This all is the first pass of the integration. There are plans do expand the Lua support and make more of the in-game structures available.
+
+### More Mapped Events and 
+Currently only the manipulation of the game definitions is available, but the plan is to give access to the entities as well. For example, OnEntitySpawn (or equivalent) which would allow us to add stuff like "skill based extra drops" etc
+
+### Access to the Entities
+Also access to all in-game entities ie the gnomes, mants, workshops, well, everything, really.
+
+### Maybe ...
+However, there is currently no roadmap nor are there any promises. Everything might happen if and when there is time. On the other hand, nothing might happen as well...
