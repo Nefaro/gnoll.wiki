@@ -105,7 +105,7 @@ Currently, there are only a handful events, but future should bring more.
 - **OnGameSave( saver )** - Called when saving is in process (either manual or auto). Argument "saver" is defined [here](https://github.com/Nefaro/gnoll/blob/master/GnollModLoader/GnollModLoader/Lua/SaverProxy.cs), has a single method called "save" and expects a C# dictionary or a Lua table (that can be converted to a dictionary object).
 - **OnSaveGameLoaded( loader )** - Called when the game has loaded, but before the UI shown and control is given to the palyer. The "loader" object is described [here](https://github.com/Nefaro/gnoll/blob/master/GnollModLoader/GnollModLoader/Lua/LoaderProxy.cs), includes only one method "load()" which returns the same object that was given to the "saver".
 
-## Planned Future Feature
+## Planned Future Features
 This all is the first pass of the integration. There are plans do expand the Lua support and make more of the in-game structures available.
 
 ### More Mapped Events and 
