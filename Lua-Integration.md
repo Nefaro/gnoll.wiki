@@ -1,4 +1,3 @@
-# WIP (30.Aug.2023 - Please give me a few days to write up everything)
 # Lua Integration for Gnoll 1.14.0
 ## Introduction
 The current state of Gnomoria modding is more or less vanilla Gnomoria .xml or Gnoll. I haven't seen anything else for a long time now. 
